@@ -1,0 +1,31 @@
+get http://localhost:3003/guests
+
+###
+GET http://localhost:3003/guests/count
+
+###
+POST http://localhost:3003/guests
+Content-Type: application/json
+
+{
+  "name": "Myke"
+}
+
+###
+PUT http://localhost:3003/guests/697a0129500ee03a72344058
+Content-Type: application/json
+
+{
+  "name": "Updated Alice"
+}
+
+###
+PATCH http://localhost:3003/guests/697a61e65e6b3480d7d69492
+Content-Type: application/json
+
+{
+  "name": "Patched Nicho"
+}
+
+###
+DELETE http://localhost:3003/guests/697a0129500ee03a72344058
